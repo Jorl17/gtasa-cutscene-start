@@ -1,6 +1,6 @@
 # Cutscene Start
 
-Cutscenes start at their beginning. With many mods, the first picture of a cutscene can take several seconds, and then you miss the start of the scene and of its sound. With this add-on, the scene and the sound wait until the game runs smoothly.
+Cutscenes start at their beginning. With many mods, the first picture of a cutscene can take several seconds, and then you miss the start of the scene and the sound. With this add-on, the scene and the sound wait until the game runs smoothly.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -27,7 +27,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 **The fix.** We keep the clock at 0 and do not start the sound until two frames in a row took less than 0.1 seconds each. The camera and the people follow the same clock, so picture and sound stay together. After 15 seconds we start in any case. When you skip the cutscene, we stop waiting.
 
-The log contains how long each cutscene waited, and its longest frame.
+In the log, you find how long each cutscene waited, and the longest frame.
 
 ### Addresses in gta_sa.exe 1.0 US
 
